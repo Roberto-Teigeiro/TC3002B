@@ -240,8 +240,8 @@ def _gen_openai(messages: list[dict], model: str) -> str:
         "messages": messages,
         "stream": True,
         "max_tokens": 5000,
-        "temperature": 1.0,
-        "top_p": 1.0,
+        "temperature": 0.15,
+        "top_p": 0.95,
     }
     extra_body = _openai_structured_outputs_extra_body()
     if extra_body:
