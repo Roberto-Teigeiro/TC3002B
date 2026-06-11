@@ -1,0 +1,55 @@
+Deleted trunc.py
+Deleted zeta.py
+
+Correct execution rate: 7.06%
+['fused_mv_logsoftmax_dropout.py', 'eig.py', 'log1p.py', 'logit.py', 'asin.py', 'cos.py']
+Above is call test for openai_qwen_qwen3.6-27b_simp
+================================================================================================================================================================
+
+call_acc survivors: 6 / 85
+
+======================================================================
+=== Phase 2: execution accuracy ===
+======================================================================
+⠙ Running (1/1 containers active)... View app at 
+https://modal.com/apps/a01643651/main/ap-PZ88przEL9bvhzyt7y
+Zoy9
+
+
+██████████            | 4/6 [01Process:  83%|██████████████████████████████      | 5/6 [01:53<00:25, 25.51s/it]
+✅ finished 1/6: asin_perf.py
+✅ finished 2/6: cos_perf.py
+✅ finished 3/6: eig_perf.py
+✅ finished 4/6: fused_mv_logsoftmax_dropout_perf.py
+✅ finished 5/6: log1p_perf.py
+Process: 100%|████████████████████████████████████| 6/6 [02Process: 100%|████████████████████████████████████| 6/6 [02:17<00:00, 22.95s/it]
+
+=== Final summary ===
+{
+  "total_predictions": 85,
+  "phase1_call_acc": {
+    "passed": 6,
+    "rate": 7.06
+  },
+  "phase2_exec_acc": {
+    "passed": 6,
+    "rate": 7.06
+  },
+  "phase3_efficiency": {
+    "speedup_vs_pytorch": 0.39,
+    "raw_output_tail": 
+"==========================================================
+===========================================================
+===========================================\ncos.json: 
+0.1447\neig.json: 0.8546\nfused_mv_logsoftmax_dropout.json:
+0.3246\nlog1p.json: 0.146\nlogit.json: 0.4791\n[0.1447, 
+0.8546, 0.3246, 0.146, 0.4791]\n\nperf_results\nspeed up: 
+0.39\n=====================================================
+===========================================================
+================================================\n"
+  },
+  "artifacts_volume": "tritonbench-t-data",
+  "artifacts_subdir": "results"
+}
+Stopping app - local entrypoint completed.
+✓ App completed. View run

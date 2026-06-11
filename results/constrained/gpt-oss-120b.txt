@@ -1,0 +1,74 @@
+█▏| 38/39 [16:50<00:20, 20.35s/it]
+✅ finished 1/39: Adam_perf.py
+✅ finished 2/39: abs_perf.py
+✅ finished 3/39: asin_perf.py
+✅ finished 4/39: batch_norm_perf.py
+✅ finished 5/39: bessel_j1_perf.py
+✅ finished 6/39: cholesky_perf.py
+✅ finished 7/39: combined_activation_perf.py
+✅ finished 8/39: cos_perf.py
+✅ finished 9/39: cos_signbit_perf.py
+✅ finished 10/39: det_perf.py
+✅ finished 11/39: determinant_via_qr_perf.py
+✅ finished 12/39: eig_perf.py
+✅ finished 13/39: exp_mean_perf.py
+✅ finished 14/39: fftn_perf.py
+✅ finished 15/39: floor_perf.py
+✅ finished 16/39: fused_mv_sigmoid_sub_perf.py
+✅ finished 17/39: fused_qr_solve_perf.py
+✅ finished 18/39: gelu_perf.py
+✅ finished 19/39: i0_perf.py
+✅ finished 20/39: invert_matrix_lu_perf.py
+✅ finished 21/39: leaky_relu_perf.py
+✅ finished 22/39: log1p_perf.py
+✅ finished 23/39: log_perf.py
+✅ finished 24/39: log_tanh_perf.py
+✅ finished 25/39: logit_perf.py
+✅ finished 26/39: matrix_power_eig_perf.py
+✅ finished 27/39: polygamma_perf.py
+✅ finished 28/39: pseudoinverse_svd_perf.py
+✅ finished 29/39: reciprocal_perf.py
+✅ finished 30/39: scaled_add_norm_perf.py
+✅ finished 31/39: selu_perf.py
+✅ finished 32/39: sigmoid_argmax_perf.py
+✅ finished 33/39: softmax_perf.py
+✅ finished 34/39: solve_perf.py
+✅ finished 35/39: sqrt_exp_perf.py
+✅ finished 36/39: std_perf.py
+✅ finished 37/39: svd_perf.py
+✅ finished 38/39: tensordot_rsqrt_perf.py
+Process: 100%|██████████████████████████████████| 39/39 [17:16<00:00, 26.57s/it]
+
+=== Final summary ===
+{
+  "total_predictions": 166,
+  "phase1_call_acc": {
+    "passed": 39,
+    "rate": 23.49
+  },
+  "phase2_exec_acc": {
+    "passed": 39,
+    "rate": 23.49
+  },
+  "phase3_efficiency": {
+    "speedup_vs_pytorch": 0.44,
+    "raw_output_tail": 
+"=========================================================================================================================
+=======================================\nabs.json: 0.1442\nbatch_norm.json: 0.2407\nbessel_j1.json: 0.6674\ncholesky.json:
+0.35\ncombined_activation.json: 0.2775\ncos.json: 0.1454\ncos_signbit.json: 0.2078\ndet.json: 
+0.4235\ndeterminant_via_qr.json: 0.5003\neig.json: 0.8724\nexp_mean.json: 0.1458\nfftn.json: 0.1809\nfloor.json: 
+0.1438\nfused_mv_sigmoid_sub.json failed\nfused_qr_solve.json: 0.6104\ngelu.json: 0.1466\ni0.json: 
+0.2341\ninvert_matrix_lu.json: 1.6847\nleaky_relu.json: 0.129\nlog.json: 0.1459\nlog1p.json: 0.1465\nlog_tanh.json: 
+0.4621\nlogit.json: 0.4783\nmatrix_power_eig.json failed\npolygamma.json: 0.2372\npseudoinverse_svd.json: 
+1.015\nreciprocal.json: 0.1443\nscaled_add_norm.json: 0.2318\nselu.json: 1.1996\nsigmoid_argmax.json: 
+0.1532\nsoftmax.json: 1.0968\nsolve.json: 0.8624\nsqrt_exp.json: 0.2786\nstd.json failed\nsvd.json: 
+1.052\ntensordot_rsqrt.json: 0.2929\ntrunc.json: 0.1441\n[0.1442, 0.2407, 0.6674, 0.35, 0.2775, 0.1454, 0.2078, 0.4235, 
+0.5003, 0.8724, 0.1458, 0.1809, 0.1438, 0.6104, 0.1466, 0.2341, 1.6847, 0.129, 0.1459, 0.1465, 0.4621, 0.4783, 0.2372, 
+1.015, 0.1443, 0.2318, 1.1996, 0.1532, 1.0968, 0.8624, 0.2786, 1.052, 0.2929, 0.1441]\n\nperf_results\nspeed up: 
+0.44\n====================================================================================================================
+============================================\n"
+  },
+  "artifacts_volume": "tritonbench-t-data",
+  "artifacts_subdir": "results_7_xgrammar"
+}
+Stopping app - local entrypoint completed.

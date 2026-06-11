@@ -1,0 +1,27 @@
+Process: 100%|██████████████████████████████████| 18/18 [14:49<00:00, 29.92s/it]Process: 100%|██████████████████████████████████| 18/18 [14:49<00:00, 49.39s/it]
+{
+  "total_predictions": 166,
+  "phase1_call_acc": {
+    "passed": 18,
+    "rate": 10.84
+  },
+  "phase2_exec_acc": {
+    "passed": 18,
+    "rate": 10.84
+  },
+  "phase3_efficiency": {
+    "speedup_vs_pytorch": 0.33,
+    "raw_output_tail": 
+"=======================================================================================================================================================
+=========\nautocast.json: 0.1555\ncos_signbit.json: 0.2037\nexp.json: 0.1516\nexp_mean.json failed\nfloor.json: 0.1439\nfused_mv_sigmoid_sub.json 
+failed\nleaky_relu.json failed\nlog.json: 0.1536\nlogit.json: 0.4792\nmatrix_multiply_and_row_dot.json failed\nqr.json: 0.6483\nrad2deg_sqrt.json: 
+0.1801\nrsqrt.json: 0.6276\nscaled_add_norm.json: 0.3193\nsilu_batch_norm.json failed\nsolve_and_add_scaled_vector..json: 0.6046\nsqrt_exp.json: 
+0.2778\n[0.1555, 0.2037, 0.1516, 0.1439, 0.1536, 0.4792, 0.6483, 0.1801, 0.6276, 0.3193, 0.6046, 0.2778]\n\nperf_results\nspeed up: 
+0.33\n==================================================================================================================================================
+==============\n"
+  },
+  "artifacts_volume": "tritonbench-t-data",
+  "artifacts_subdir": "results"
+}
+✓ App completed. View run at https://modal.com/apps/a01643651/main/ap-WTGuvFJaFLBitDMhUElQoC
+░▒▓ ~/s/r/TritonBench4Modal  on main !2 ▓▒░                                                                     ░▒▓ ✔️  took 26m 12s  at 10:18:32 AM ▓▒░
