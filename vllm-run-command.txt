@@ -1,0 +1,9 @@
+Command used to start vllm with openai gpt oss on a vm on digitalocean/ also used to start qwen 27B on that same machine
+docker run -e HF_TOKEN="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"    --ipc=host --gpus all    --network host    -v $(pwd)/GPT-OSS_Hopper.yaml:/workspace/GPT-OSS_Hopper.yaml    vllm/vllm-openai:latest    --model openai/gpt-oss-120b    --config /workspace/GPT-OSS_Hopper.yaml    --tensor-parallel-size 1    --linear-backend marlin    --max-model-len 110256
+
+Contents of gpt-oss_hopper.yaml: obtained from https://docs.vllm.ai/projects/recipes/en/latest/OpenAI/GPT-OSS.html
+
+no-enable-prefix-caching: true
+max-cudagraph-capture-size: 2048
+max-num-batched-tokens: 8192
+stream-interval: 20
